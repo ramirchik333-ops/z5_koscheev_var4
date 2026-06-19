@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KreditCalc.CalculatorPage"
+             Title="калькулятор">
+
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <StackLayout Padding="16" Spacing="10">
+
+            <Label Text="сумма кредита (руб.):" />
+            <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
+                <Entry x:Name="entrySumma"
+       Placeholder="например: 10000"
+       Keyboard="Numeric"
+       TextColor="Black" />
+            </Frame>
+
+            <Label Text="срок (в месяцах):" />
+            <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
+                <Entry x:Name="entrySrok"
+       Placeholder="например: 24"
+       Keyboard="Numeric"
+       TextColor="Black" />
+            </Frame>
+
+            <Label Text="вид платежа:" />
+            <Frame BorderColor="Gray" CornerRadius="6" Padding="4" HasShadow="False">
+                <Picker x:Name="pickerVid"
+        SelectedIndexChanged="OnVidChanged"
+        TextColor="Black">
+                    <Picker.Items>
+                        <x:String>аннуитетный</x:String>
+                        <x:String>дифференцированный</x:String>
+                        <x:String>ипотека</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <Label x:Name="labelStavka" Text="процентная ставка: 15%" />
+            <Slider x:Name="sliderStavka"
+        ValueChanged="OnStavkaChanged"
+        MinimumTrackColor="#e53935"
+        ThumbColor="#e53935" />
+
+            <Button Text="рассчитать"
+                    Clicked="OnRaschitat"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="6" />
+            <Button Text="Static"
+        Clicked="OnStaticClicked"
+        BackgroundColor="#4caf50"
+        TextColor="White"
+        CornerRadius="6" />
+            <Frame x:Name="frameResult"
+                   BorderColor="#2196F3"
+                   CornerRadius="8"
+                   Padding="12"
+                   HasShadow="True"
+                   IsVisible="False">
+                <StackLayout Spacing="6">
+                    <Label x:Name="labelEzhemes"
+                           FontSize="15"
+                           TextColor="Black"
+                           IsVisible="False" />
+                    <Label x:Name="labelObshaya"
+                           TextColor="Black"
+                           FontSize="15" />
+                    <Label x:Name="labelPereplata"
+                           TextColor="Black"
+                           FontSize="15" />
+                </StackLayout>
+            </Frame>
+
+            <Label x:Name="labelError"
+                   TextColor="Red"
+                   IsVisible="False"
+                   FontSize="13" />
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

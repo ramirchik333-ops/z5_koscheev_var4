@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KreditCalc.ResultPage"
+             Title="результат"
+             BackgroundColor="#2b2b2b">
+
+    <StackLayout VerticalOptions="CenterAndExpand" Padding="30" Spacing="16">
+
+        <Label x:Name="LabelVid"
+               TextColor="#ffffff"
+               FontSize="18"
+               HorizontalTextAlignment="Center" />
+
+        <Label x:Name="LabelOpis"
+               TextColor="#cccccc"
+               FontSize="14"
+               HorizontalTextAlignment="Center" />
+
+        <Label x:Name="LabelSlider"
+               TextColor="#e53935"
+               FontSize="16"
+               HorizontalTextAlignment="Center" />
+
+        <Button Text="назад"
+                BackgroundColor="#e53935"
+                TextColor="#ffffff"
+                CornerRadius="6"
+                Clicked="OnBackClicked" />
+
+    </StackLayout>
+
+</ContentPage>

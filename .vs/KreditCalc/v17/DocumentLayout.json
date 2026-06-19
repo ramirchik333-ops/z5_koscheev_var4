@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\calculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\calculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\mystyles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\mystyles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\resultpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\resultpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\resultpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\resultpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|c:\\users\\sasha\\source\\repos\\kreditcalc\\kreditcalc\\kreditcalc\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D8F2B4-9A5D-4DD6-8B66-EEA5A4FB083C}|KreditCalc\\KreditCalc\\KreditCalc.csproj|solutionrelative:kreditcalc\\kreditcalc\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResultPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\ResultPage.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\ResultPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\ResultPage.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\ResultPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T06:10:05.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResultPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\ResultPage.xaml",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\ResultPage.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\ResultPage.xaml",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\ResultPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T06:09:29.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\MainPage.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T05:27:04.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\MainPage.xaml",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\MainPage.xaml",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:25:22.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WelcomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\WelcomePage.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\WelcomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\WelcomePage.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\WelcomePage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T05:23:35.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\WelcomePage.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\WelcomePage.xaml",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\WelcomePage.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T05:23:03.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mystyles.css",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\mystyles.css",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\mystyles.css",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\mystyles.css",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\mystyles.css",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-18T05:18:36.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrencyPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CurrencyPage.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\CurrencyPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CurrencyPage.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\CurrencyPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:32:14.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\App.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\App.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:28:38.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CurrencyPage.xaml",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\CurrencyPage.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CurrencyPage.xaml",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\CurrencyPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-17T10:28:12.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalculatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\CalculatorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CalculatorPage.xaml.cs",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\CalculatorPage.xaml.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAA9wKIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:30:22.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalculatorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CalculatorPage.xaml",
+              "RelativeDocumentMoniker": "KreditCalc\\KreditCalc\\CalculatorPage.xaml",
+              "ToolTip": "C:\\Users\\sasha\\source\\repos\\KreditCalc\\KreditCalc\\KreditCalc\\CalculatorPage.xaml",
+              "RelativeToolTip": "KreditCalc\\KreditCalc\\CalculatorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-17T10:27:51.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
